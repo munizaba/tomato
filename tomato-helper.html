@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🍅 Tomato Growing Helper</title>
+    <link rel="stylesheet" href="tomato-helper.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🍅 Tomato Growing Helper</h1>
+            <p class="subtitle">Your personal guide to growing healthy, delicious tomatoes</p>
+        </header>
+
+        <nav class="menu">
+            <button class="menu-btn active" data-section="watering">
+                💧 Watering
+            </button>
+            <button class="menu-btn" data-section="growth">
+                🌱 Growth Stages
+            </button>
+            <button class="menu-btn" data-section="fertilizing">
+                🌿 Fertilizing
+            </button>
+            <button class="menu-btn" data-section="problems">
+                🐛 Problems
+            </button>
+            <button class="menu-btn" data-section="harvest">
+                🍅 Harvest
+            </button>
+            <button class="menu-btn" data-section="checklist">
+                ✓ Checklist
+            </button>
+        </nav>
+
+        <main class="content">
+            <!-- Watering Section -->
+            <section id="watering" class="section active">
+                <h2>💧 Watering Schedule & Tips</h2>
+                
+                <div class="card">
+                    <h3>🌱 Seedlings (0-3 weeks)</h3>
+                    <ul>
+                        <li>Water lightly every 1-2 days</li>
+                        <li>Keep soil moist but not soggy</li>
+                        <li>Mist with spray bottle for gentle watering</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>🪴 Young Plants (3-8 weeks)</h3>
+                    <ul>
+                        <li>Water every 2-3 days</li>
+                        <li>Provide 1-2 inches of water per week</li>
+                        <li>Check soil moisture 2 inches deep</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>🌿 Mature Plants (Flowering/Fruiting)</h3>
+                    <ul>
+                        <li>Water deeply 2-3 times per week</li>
+                        <li>Provide 1-2 inches of water per week</li>
+                        <li>Water at base, avoid wetting leaves</li>
+                        <li>Increase watering during fruit development</li>
+                    </ul>
+                </div>
+
+                <div class="tip">
+                    <strong>💡 Pro Tip:</strong> Water in the morning to prevent fungal diseases and allow leaves to dry during the day!
+                </div>
+            </section>
+
+            <!-- Growth Stages Section -->
+            <section id="growth" class="section">
+                <h2>🌱 Growth Stage Guide</h2>
+                
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker">Week 0-2</div>
+                        <div class="timeline-content">
+                            <h3>🌰 Germination</h3>
+                            <ul>
+                                <li>Keep soil 70-80°F (21-27°C)</li>
+                                <li>Seeds sprout in 5-10 days</li>
+                                <li>Need 14-16 hours of light daily</li>
+                                <li>Keep soil consistently moist</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker">Week 3-8</div>
+                        <div class="timeline-content">
+                            <h3>🌱 Seedling Stage</h3>
+                            <ul>
+                                <li>Transplant after first true leaves appear</li>
+                                <li>Start hardening off at week 6</li>
+                                <li>Move outdoors gradually</li>
+                                <li>Transplant to garden at week 8</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker">Week 9-12</div>
+                        <div class="timeline-content">
+                            <h3>🌿 Vegetative Growth</h3>
+                            <ul>
+                                <li>Rapid leaf and stem growth</li>
+                                <li>Start staking or caging plants</li>
+                                <li>Prune suckers for larger fruit</li>
+                                <li>Mulch around base to retain moisture</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker">Week 13-16</div>
+                        <div class="timeline-content">
+                            <h3>🌼 Flowering</h3>
+                            <ul>
+                                <li>Yellow flowers appear</li>
+                                <li>Ensure good pollination</li>
+                                <li>Small fruits start forming after pollination</li>
+                                <li>Continue regular feeding</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker">Week 17+</div>
+                        <div class="timeline-content">
+                            <h3>🍅 Fruiting & Ripening</h3>
+                            <ul>
+                                <li>Fruits grow and change color</li>
+                                <li>Harvest when fully colored</li>
+                                <li>Takes 60-100 days from transplant</li>
+                                <li>Plants produce continuously</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Fertilizing Section -->
+            <section id="fertilizing" class="section">
+                <h2>🌿 Fertilizing Guide</h2>
+                
+                <div class="card">
+                    <h3>🌱 Seedlings</h3>
+                    <ul>
+                        <li>Start light feeding at 2-3 weeks old</li>
+                        <li>Use diluted (1/4 strength) liquid fertilizer</li>
+                        <li>Feed once per week</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>🪴 Transplanting</h3>
+                    <ul>
+                        <li>Mix compost into planting hole</li>
+                        <li>Add calcium (crushed eggshells or lime)</li>
+                        <li>Prevents blossom end rot</li>
+                        <li>Add slow-release fertilizer to soil</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>🌿 Growing Season</h3>
+                    <ul>
+                        <li>Fertilize every 2-3 weeks</li>
+                        <li>Use balanced fertilizer (10-10-10) early on</li>
+                        <li>Switch to low-nitrogen (5-10-10) when flowering</li>
+                        <li>Side-dress with compost monthly</li>
+                    </ul>
+                </div>
+
+                <div class="warning">
+                    <strong>⚠️ Warning:</strong> Too much nitrogen = lots of leaves, fewer tomatoes! Switch to lower nitrogen once plants start flowering.
+                </div>
+            </section>
+
+            <!-- Problems Section -->
+            <section id="problems" class="section">
+                <h2>🐛 Common Problems & Solutions</h2>
+                
+                <div class="problem-card">
+                    <h3>🟤 Blossom End Rot (Black Bottom)</h3>
+                    <div class="problem-solution">
+                        <div class="problem-cause">
+                            <strong>Cause:</strong> Calcium deficiency or inconsistent watering
+                        </div>
+                        <div class="solution">
+                            <strong>Solutions:</strong>
+                            <ul>
+                                <li>Add calcium to soil (crushed eggshells, lime)</li>
+                                <li>Maintain consistent watering schedule</li>
+                                <li>Mulch to retain soil moisture</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="problem-card">
+                    <h3>💛 Yellow Leaves</h3>
+                    <div class="problem-solution">
+                        <div class="problem-cause">
+                            <strong>Causes:</strong> Overwatering, nitrogen deficiency, or natural aging
+                        </div>
+                        <div class="solution">
+                            <strong>Solutions:</strong>
+                            <ul>
+                                <li>Check for overwatering - reduce if soil is soggy</li>
+                                <li>Add nitrogen fertilizer if needed</li>
+                                <li>Remove lower leaves (normal aging)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="problem-card">
+                    <h3>💔 Cracked Fruit</h3>
+                    <div class="problem-solution">
+                        <div class="problem-cause">
+                            <strong>Cause:</strong> Inconsistent watering causing rapid growth
+                        </div>
+                        <div class="solution">
+                            <strong>Solutions:</strong>
+                            <ul>
+                                <li>Water more consistently</li>
+                                <li>Pick fruit slightly early if cracking persists</li>
+                                <li>Add mulch to stabilize soil moisture</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="problem-card">
+                    <h3>🌸 No Fruit Setting</h3>
+                    <div class="problem-solution">
+                        <div class="problem-cause">
+                            <strong>Causes:</strong> Temperature extremes or poor pollination
+                        </div>
+                        <div class="solution">
+                            <strong>Solutions:</strong>
+                            <ul>
+                                <li>Temperature too hot (&gt;90°F) or cold (&lt;55°F)</li>
+                                <li>Gently shake plants to help pollination</li>
+                                <li>Reduce nitrogen, increase phosphorus</li>
+                                <li>Provide shade during extreme heat</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="problem-card">
+                    <h3>🐛 Pests (Aphids, Hornworms, etc.)</h3>
+                    <div class="problem-solution">
+                        <div class="problem-cause">
+                            <strong>Common Pests:</strong> Aphids, hornworms, whiteflies, spider mites
+                        </div>
+                        <div class="solution">
+                            <strong>Solutions:</strong>
+                            <ul>
+                                <li>Hand-pick large pests like hornworms</li>
+                                <li>Spray with neem oil or insecticidal soap</li>
+                                <li>Encourage beneficial insects (ladybugs, lacewings)</li>
+                                <li>Use row covers for prevention</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Harvest Section -->
+            <section id="harvest" class="section">
+                <h2>🍅 Harvest Guide</h2>
+                
+                <div class="card">
+                    <h3>⏰ When to Harvest</h3>
+                    <ul>
+                        <li>Fruit is fully colored (red, yellow, orange, etc.)</li>
+                        <li>Slightly soft when gently squeezed</li>
+                        <li>Has a fruity aroma at the stem end</li>
+                        <li>Easily separates from vine with gentle twist</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>✂️ How to Harvest</h3>
+                    <ul>
+                        <li>Twist and pull gently, or use scissors/pruners</li>
+                        <li>Leave a small stem attached if possible</li>
+                        <li>Harvest regularly to encourage more fruit production</li>
+                        <li>Handle carefully to avoid bruising</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>📦 Storage Tips</h3>
+                    <ul>
+                        <li>Store at room temperature (65-70°F)</li>
+                        <li>NEVER refrigerate (destroys flavor and texture)</li>
+                        <li>Use within 1 week for best flavor</li>
+                        <li>Store stem-side down to prevent moisture loss</li>
+                        <li>Keep out of direct sunlight</li>
+                    </ul>
+                </div>
+
+                <div class="tip">
+                    <strong>💡 Pro Tip:</strong> Pick slightly underripe if temperature exceeds 90°F to prevent sunscald. They'll ripen indoors!
+                </div>
+            </section>
+
+            <!-- Checklist Section -->
+            <section id="checklist" class="section">
+                <h2>✓ Care Checklist</h2>
+                
+                <div class="checklist-card">
+                    <h3>📅 Daily Tasks</h3>
+                    <div class="checklist">
+                        <label class="checkbox-item">
+                            <input type="checkbox">
+                            <span>Check soil moisture (2 inches deep)</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox">
+                            <span>Inspect plants for pests on leaves</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox">
+                            <span>Look for ripe tomatoes to harvest</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox">
+                            <span>Check for wilting or disease signs</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="checklist-card">
+                    <h3>📅 Weekly Tasks</h3>
+                    <div class="checklist">
+                        <label class="checkbox-item">
+                            <input type="checkbox">
+                            <span>Deep water if no rain (1-2 inches)</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox">
+                            <span>Prune suckers (optional, for larger fruit)</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox">
+                            <span>Check stakes/cages for proper support</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox">
+                            <span>Remove yellow or diseased leaves</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox">
+                            <span>Inspect for hornworms and other pests</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="checklist-card">
+                    <h3>📅 Every 2-3 Weeks</h3>
+                    <div class="checklist">
+                        <label class="checkbox-item">
+                            <input type="checkbox">
+                            <span>Fertilize plants with appropriate fertilizer</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox">
+                            <span>Add mulch if needed (2-3 inches deep)</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox">
+                            <span>Check for signs of disease (spots, mold)</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox">
+                            <span>Adjust ties on stakes as plants grow</span>
+                        </label>
+                    </div>
+                </div>
+
+                <button class="reset-btn" onclick="resetChecklist()">Reset All Checkboxes</button>
+            </section>
+        </main>
+
+        <footer>
+            <p>Happy growing! 🌱 May your tomatoes be plentiful and delicious! 🍅</p>
+        </footer>
+    </div>
+
+    <script src="tomato-helper.js"></script>
+</body>
+</html>
